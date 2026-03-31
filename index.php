@@ -1,27 +1,30 @@
 <!DOCTYPE html>
-<html lang="en">
+<html>
 <head>
-  <meta charset="UTF-8">
-  <title>About Me</title>
-  <link rel="stylesheet" href="assets/css/style.css">
+  <title>Form Sederhana</title>
+  <link rel="stylesheet" href="assets/style.css">
 </head>
 <body>
-  <h1>Registration Form</h1>
-  <form action="proses.php" method="post">
-    <label for="firstname">Firstname:</label>
-    <input type="text" id="firstname" name="firstname" required>
 
-    <label for="lastname">Lastname:</label>
-    <input type="text" id="lastname" name="lastname" required>
+<div class="container">
+  <h1>Form</h1>
 
-    <label for="phone">Phone Number:</label>
-    <input type="text" id="phone" name="phone" required>
+  <form method="POST">
+    <label>Firstname</label>
+    <input type="text" name="firstname">
 
-    <label for="address">Address:</label>
-    <textarea id="address" name="address" required></textarea>
+    <label>Lastname</label>
+    <input type="text" name="lastname">
+
+    <label>Phone Number</label>
+    <input type="text" name="phone">
+
+    <label>Address</label>
+    <textarea name="address"></textarea>
 
     <button type="submit">Submit</button>
-    <button type="reset">Reset</button>
   </form>
+</div>
+
 </body>
 </html>
